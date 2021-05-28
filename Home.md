@@ -14,5 +14,5 @@
 ## Demo Snapshot
 
 <p align="center">
-  <img width=300 height=600 src="https://github.com/devrath/fluffy-okhttp-interceptors/blob/main/Application/device-2021-05-28-172347.png">
+  <img width=300 height=600 src="https://github.com/devrath/fluffy-okhttp-interceptors/blob/main/Application/demo.png">
 </p>
